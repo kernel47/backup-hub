@@ -1,0 +1,16 @@
+{
+  "netbackup": {
+    "policies": {
+      "index": "netbackup-policies",
+      "asset_field": "master_server.keyword",
+      "date_field": "@timestamp",
+      "name_field": "policy_name"
+    },
+    "jobs": {
+      "index": "netbackup-jobs",
+      "asset_field": "master_server.keyword",
+      "date_field": "@timestamp",
+      "job_type_field": "job_type"
+    }
+  }
+}
